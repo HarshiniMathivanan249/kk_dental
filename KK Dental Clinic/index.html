@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KK Dental Clinic | Trusted Dental Care in Kattupakkam, Chennai</title>
+  <meta name="description" content="Demo website for KK Dental Clinic in Kattupakkam, Chennai. Dental consultation, cleaning, root canal, extraction, fillings, whitening, braces and crowns." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-left">
+          <span>📍 Kattupakkam, Chennai</span>
+          <span>🕒 Mon-Sat: 10am-1:30pm, 5:30pm-9pm</span>
+        </div>
+        <a href="tel:+919884874808">☎ +91 9884874808</a>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="#home" aria-label="KK Dental Clinic home">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9.2 2 7.1 4.3 7.1 7.1c0 2.1.8 3.2 1.5 4.5.4.7.7 1.5.7 2.6 0 2.5.8 7.8 2.7 7.8s2.7-5.3 2.7-7.8c0-1.1.3-1.9.7-2.6.7-1.3 1.5-2.4 1.5-4.5C16.9 4.3 14.8 2 12 2z"/></svg>
+          </span>
+          <span><strong>KK DENTAL</strong><small>CLINIC</small></span>
+        </a>
+        <div class="desktop-menu">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#why-us">Why Choose Us</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-outline" href="tel:+919884874808">☎ Call Now</a>
+          <button class="btn btn-primary" data-scroll="#appointment">📅 Book Appointment</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact Us</a>
+        <a class="mobile-call" href="tel:+919884874808">☎ Call +91 9884874808</a>
+        <button class="btn btn-primary" data-scroll="#appointment">📅 Book Appointment</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-blob blob-left"></div>
+      <div class="hero-blob blob-right"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="pill">📍 Kattupakkam, Chennai</div>
+          <h1>Trusted Dental Care in <span>Kattupakkam, Chennai</span></h1>
+          <p>Experience gentle, affordable, and family-friendly dental care from expert dental surgeons. We prioritize your comfort and oral health.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" data-scroll="#appointment">📅 Book Appointment</button>
+            <a class="btn btn-light btn-large" href="tel:+919884874808">☎ Call Now</a>
+            <a class="btn btn-ghost btn-large" href="https://maps.google.com/?q=KK+Dental+Clinic+Kattupakkam+Chennai+Tamil+Nadu+600056" target="_blank" rel="noreferrer">📍 Get Directions</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric"><span class="metric-icon">⭐</span><div><strong>4.2 Star Google Rating</strong><small>31+ Patient Reviews</small></div></div>
+            <div class="metric"><span class="metric-icon sky">🛡️</span><div><strong>Dr. S. Raji Arun</strong><small>B.D.S., M.Sc. Clinical Research</small></div></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-1">
+          <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Dental clinic treatment room" />
+            <div class="review-float"><div class="stars">★★★★<span>★</span> <b>4.2</b></div><strong>“Most gentle dental care ever experienced!”</strong><small>— Verified Google Review</small></div>
+            <div class="comfort-float">💙<strong>Family Friendly</strong><small>Gentle for All Ages</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-banner reveal">
+          <div class="trust-left"><span class="big-icon">✅</span><div><h3>Genuine Local Family Practice</h3><p>Serving the Kattupakkam community in Chennai with sincere, quality dental check-ups and orthodontic care. Check out our physical ratings and real patients' stories.</p></div></div>
+          <div class="rating-box"><div><strong>4.2 / 5.0</strong><small>Google Rating</small></div><i></i><div><strong>31</strong><small>Google Reviews</small></div></div>
+        </div>
+        <div class="trust-grid" id="trustGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="doctor-card reveal">
+          <div class="doctor-frame"></div>
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. S. Raji Arun - chief Dentist at KK Dental Clinic" />
+          <div class="doctor-badge"><span>🏆</span><div><strong>Dr. S. Raji Arun</strong><small>B.D.S., M.Sc. (Clinical Research)</small></div></div>
+        </div>
+        <div class="about-copy reveal delay-1">
+          <span class="section-kicker">About KK Dental Clinic</span>
+          <h2>Attentive and Gentle Dental Treatments for Your Entire Family</h2>
+          <p>At <strong>KK Dental Clinic</strong>, we are committed to providing premium, hygienic, and affordable dental services under one roof in Kattupakkam, Chennai. Under the trusted clinical supervision of <strong>Dr. S. Raji Arun</strong>, our practice has built a strong local reputation based on painless procedures and fair treatment plans.</p>
+          <p>Whether you are looking for simple diagnostic check-ups, regular teeth scaling, wisdom tooth surgical extraction, root canal therapy, braces, or custom zirconia crowns, we explain every clinical condition transparently before beginning.</p>
+          <h3>👤 Who We Serve</h3>
+          <div class="serve-grid">
+            <div><span>😊</span><strong>Friendly Child Dentistry</strong><p>Special gentleness to ease dental anxiety and create positive lifelong check-up habits for kids.</p></div>
+            <div><span>🛡️</span><strong>Working Professionals</strong><p>Flexible evening hours up to 9 PM and convenient weekend slots to match tight work routines.</p></div>
+            <div><span>🤝</span><strong>Seniors & Geriatric Care</strong><p>Compassionate dental crown fittings, root canals, and extractions with clear explanation.</p></div>
+          </div>
+          <div class="check-list"><span>✅ Sterilized single-use materials and tools</span><span>✅ Gentle dental check-up methodologies</span><span>✅ Fair prices with no hidden charges</span><span>✅ Advanced digital imaging diagnostics</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">Our Dental Specialties</span><h2>Complete Family Dentistry Under One Roof</h2><p>From routine preventive care to advanced restorative treatments, choose a service below to view details or book an appointment.</p></div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">The Patient Experience</span><h2>Why Patients Choose KK Dental Clinic</h2><p>We understand visiting a dentist can be stressful. We design our entire patient journey around physical hygiene, clear pricing, and incredibly gentle treatments.</p></div>
+        <div class="why-grid" id="whyGrid"></div>
+        <div class="local-callout reveal"><div><h4>Resident of Kattupakkam, Iyyappanthangal or Poonamallee?</h4><p>We are located centrally on Bajanai Koil street, right next to primary bus and auto stands for easy access.</p></div><a class="btn btn-primary" href="#contact">Find Us On Maps</a></div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">Clinic Gallery</span><h2>A Clean, Calm and Patient-Friendly Dental Space</h2><p>Replace these professional placeholders with actual clinic entrance, reception, treatment room and equipment photos when ready.</p></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal"><span class="section-kicker">Patient Testimonials</span><h2>Local Patients Share Their Experience</h2><p>Realistic sample reviews showing the type of trust a dedicated clinic website can highlight for new patients.</p></div>
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <section class="appointment-section" id="appointment">
+      <div class="container narrow">
+        <div class="appointment-card reveal">
+          <div class="appointment-head"><span>📅</span><div><h2>Request a Dental Appointment</h2><p>Share your details and our clinic team will contact you to confirm your appointment.</p></div></div>
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <label>Full Name <input type="text" name="name" placeholder="Enter your name" /></label>
+              <label>Phone Number <input type="tel" name="phone" placeholder="10-digit mobile number" /></label>
+              <label>Preferred Date <input type="date" name="preferredDate" /></label>
+              <label>Service Needed <select name="serviceNeeded" id="serviceSelect"><option value="">Select a dental service</option></select></label>
+            </div>
+            <div class="slot-box"><strong>Preferred Time Slot</strong><div class="slots"><button type="button" class="slot" data-slot="morning">🌤 Morning<br><small>10:00 AM - 1:30 PM</small></button><button type="button" class="slot active" data-slot="evening">🌙 Evening<br><small>5:30 PM - 9:00 PM</small></button></div></div>
+            <label>Message <textarea name="message" rows="4" placeholder="Tell us about your dental concern"></textarea></label>
+            <div class="form-note">ℹ️ Our clinic team will contact you to confirm your appointment.</div>
+            <button class="btn btn-primary btn-large full" type="submit">Send Appointment Request</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-kicker">Contact & Location</span>
+          <h2>Visit KK Dental Clinic in Kattupakkam</h2>
+          <p>Call, WhatsApp or get directions to the clinic. This demo makes all important contact actions available in one place for patients.</p>
+          <div class="contact-cards">
+            <div><span>📍</span><strong>Address</strong><p>No:2/385, KGT Complex, Bajanai Koil St, Kattupakkam, Chennai, Tamil Nadu 600056</p></div>
+            <div><span>☎</span><strong>Phone</strong><p><a href="tel:+919884874808">+91 9884874808</a><br><a href="tel:+919551151625">+91 9551151625</a></p></div>
+            <div><span>✉</span><strong>Email</strong><p><a href="mailto:kkdentalclinic@gmail.com">kkdentalclinic@gmail.com</a></p></div>
+            <div><span>🕒</span><strong>Opening Hours</strong><p>Mon-Sat: 10:00 AM - 1:30 PM, 5:30 PM - 9:00 PM<br>Sunday: Closed</p></div>
+          </div>
+          <div class="contact-actions"><a class="btn btn-primary" href="https://wa.me/919884874808?text=Hello%20KK%20Dental%20Clinic,%20I'd%20like%20to%20book%20an%20appointment." target="_blank" rel="noreferrer">💬 WhatsApp</a><a class="btn btn-light" href="tel:+919884874808">☎ Call Button</a><a class="btn btn-ghost" href="https://maps.google.com/?q=KK+Dental+Clinic+Kattupakkam+Chennai+Tamil+Nadu+600056" target="_blank" rel="noreferrer">📍 Get Directions</a></div>
+        </div>
+        <div class="map-card reveal delay-1"><iframe title="KK Dental Clinic Google Maps location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.6432029312154!2d80.12879557454942!3d13.058399912952565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52613b5e4073fb%3A0xc3f8b0e737c3fd02!2sKK%20DENTAL%20CLINIC!5e0!3m2!1sen!2sin!4v1719480000000!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home"><span class="logo-mark">🦷</span><span><strong>KK DENTAL</strong><small>CLINIC</small></span></a><p>Premium, hygienic and affordable dental care for families in Kattupakkam, Chennai.</p></div>
+      <div><h4>Quick Links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#appointment">Appointment</a><a href="#contact">Contact</a></div>
+      <div><h4>Services</h4><a href="#services">Root Canal</a><a href="#services">Teeth Cleaning</a><a href="#services">Braces</a><a href="#services">Dental Crowns</a></div>
+      <div><h4>Contact</h4><p>No:2/385, KGT Complex, Bajanai Koil St, Kattupakkam, Chennai</p><p>+91 9884874808</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 KK Dental Clinic. Demo website for presentation purposes.</div>
+  </footer>
+
+  <div class="floating-actions" id="floatingActions"><button id="scrollTop" title="Scroll to top">↑</button><a href="tel:+919884874808" title="Call clinic">☎</a><a class="whatsapp" href="https://wa.me/919884874808?text=Hello%20KK%20Dental%20Clinic,%20I'd%20like%20to%20enquire%20about%20a%20dental%20appointment." target="_blank" rel="noreferrer" title="WhatsApp">💬</a></div>
+
+  <div class="modal" id="serviceModal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
